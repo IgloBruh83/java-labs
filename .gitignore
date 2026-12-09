@@ -1,0 +1,65 @@
+# Java compiled files
+*.class
+
+# Java packages
+*.jar
+*.war
+*.ear
+
+# JVM logs and crash reports
+*.log
+hs_err_pid*
+replay_pid*
+
+# Build directories
+bin/
+out/
+build/
+target/
+dist/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Eclipse
+.metadata/
+.settings/
+.classpath
+.project
+
+# NetBeans
+nbproject/private/
+nbbuild/
+nbdist/
+
+# VS Code
+.vscode/
+
+# Gradle
+.gradle/
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+
+# Local JDK installations
+jdk/
+jre/
+jdk-*/
+jre-*/
+
+# Environment variables
+.env
+.env.local
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# Labs
+Input/
