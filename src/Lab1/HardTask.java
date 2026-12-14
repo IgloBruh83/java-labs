@@ -58,7 +58,8 @@ public class HardTask {
         for (WatchEvent<?> event : events) {
             if (event.kind() == OVERFLOW || fileName.equals(event.context())) {
                 return true;
-            }}
+            }
+        }
         return false;
     }
 
