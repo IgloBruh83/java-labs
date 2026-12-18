@@ -1,7 +1,7 @@
 package Lab10;
 
-import Lab5.CipherTask;
-import Lab5.FileManager;
+import Lab05.CipherTask;
+import Lab05.FileManager;
 
 import java.io.IOException;
 import java.util.Locale;
