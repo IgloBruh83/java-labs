@@ -2,6 +2,9 @@
   <configuration default="false" name="Lab11-SQLite" type="Application" factoryName="Application">
     <option name="MAIN_CLASS_NAME" value="Lab11.Main" />
     <module name="Java" />
+    <classpathModifications>
+      <entry path="$PROJECT_DIR$/lib/sqlite-jdbc-3.53.4.jar" />
+    </classpathModifications>
     <option name="VM_PARAMETERS" value="--enable-native-access=ALL-UNNAMED" />
     <method v="2">
       <option name="Make" enabled="true" />
