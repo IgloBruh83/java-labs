@@ -62,5 +62,6 @@ Desktop.ini
 .DS_Store
 
 # Labs
+lab11.db*
 Input/
 Output/
